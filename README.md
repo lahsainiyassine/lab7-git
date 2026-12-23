@@ -13,8 +13,7 @@ cd mon-app-qualite && .\mvnw.cmd clean test
 
 ## Captures d'écran d'exécution
 
-### 1. Build Maven, tests JUnit 5 et exécution `com.example.App`
-![Build Maven, tests JUnit 5 et exécution `com.example.App`](screenshots/01-maven-compile-et-tests.png)
+
 
 ### 2. `sonar-project.properties` et `.github/workflows/sonarqube.yml`
 ![`sonar-project.properties` et `.github/workflows/sonarqube.yml`](screenshots/02-sonar-properties-et-workflow.png)
